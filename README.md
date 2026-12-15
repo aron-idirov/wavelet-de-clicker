@@ -93,3 +93,22 @@ Recommended Python version:
 
 ```bash
 Python 3.10+
+```
+
+## Documentation
+
+The full project report is available in Russian.
+
+[Project Report (PDF, Russian)](docs/project-report-ru.pdf)
+
+## Author & Thesis Supervisor
+
+**Author:** Aron Idir﻿ov
+
+**Thesis Supervisor:** Sergey Rybin, PhD
+
+**University:** ETU "LETI"
+
+**Degree:** Bachelor's Degree
+
+**Year:** 2026
