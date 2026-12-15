@@ -99,7 +99,7 @@ Python 3.10+
 
 The full project report is available in Russian.
 
-[Project Report (PDF, Russian)](docs/project-report-ru.pdf)
+[Project Report (PDF, Russian)](docs/graduation-work-ru.pdf)
 
 ## Author & Thesis Supervisor
 
