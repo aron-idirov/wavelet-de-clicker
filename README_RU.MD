@@ -95,7 +95,7 @@ Python 3.10+
 
 ## Документация
 
-[Выпускная квалификационная работа (PDF, Russian)](docs/project-report-ru.pdf)
+[Выпускная квалификационная работа (PDF, Russian)](docs/graduation-work-ru.pdf)
 
 ## Автор & Научный руководитель
 
